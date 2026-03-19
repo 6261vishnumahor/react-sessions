@@ -1,0 +1,154 @@
+/* Header Section */
+.header {
+    height: 60vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+.header h1 {
+    font-size: 40px;
+}
+
+.header p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* Cards Section */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px;
+    background: #f4f4f4;
+}
+
+/* Card Design */
+.card {
+    background: white;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+    animation: slideUp 1s ease;
+}
+
+/* Hover Animation */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+    background: #667eea;
+    color: white;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+
+
+
+/* body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+} */
+
+/* Card */
+.card {
+    width: 300px;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: 0.4s;
+    animation: fadeIn 1s ease;
+}
+
+/* Image */
+.card-img img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+/* Content */
+.card-content {
+    padding: 20px;
+    text-align: center;
+}
+
+.card-content h2 {
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.card-content button {
+    padding: 10px 20px;
+    border: none;
+    background: #6366f1;
+    color: white;
+    border-radius: 20px;
+    cursor: pointer;
+    /* transition: 0.3s; */
+}
+
+/* Hover Effects */
+.card:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+
+.card-content button:hover {
+    background: #4f46e5;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
